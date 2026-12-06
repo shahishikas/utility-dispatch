@@ -1,0 +1,73 @@
+Plant Id,plant,group,month,netgen_mwh
+622,Small hydro,Small hydro,1,2064
+622,Small hydro,Small hydro,2,2010
+622,Small hydro,Small hydro,3,5942
+622,Small hydro,Small hydro,4,2490
+622,Small hydro,Small hydro,5,4073
+622,Small hydro,Small hydro,6,5889
+622,Small hydro,Small hydro,7,5892
+622,Small hydro,Small hydro,8,4410
+622,Small hydro,Small hydro,9,2963
+622,Small hydro,Small hydro,10,3140
+622,Small hydro,Small hydro,11,2590
+622,Small hydro,Small hydro,12,3167
+6202,Ross,Skagit,1,43256
+6202,Ross,Skagit,2,31175
+6202,Ross,Skagit,3,44222
+6202,Ross,Skagit,4,44335
+6202,Ross,Skagit,5,29053
+6202,Ross,Skagit,6,17065
+6202,Ross,Skagit,7,19043
+6202,Ross,Skagit,8,28123
+6202,Ross,Skagit,9,38895
+6202,Ross,Skagit,10,37500
+6202,Ross,Skagit,11,41834
+6202,Ross,Skagit,12,35605
+6430,Small hydro,Small hydro,1,-125
+6430,Small hydro,Small hydro,2,-101
+6430,Small hydro,Small hydro,3,-102
+6430,Small hydro,Small hydro,4,-75
+6430,Small hydro,Small hydro,5,-59
+6430,Small hydro,Small hydro,6,-20
+6430,Small hydro,Small hydro,7,-16
+6430,Small hydro,Small hydro,8,-10
+6430,Small hydro,Small hydro,9,-16
+6430,Small hydro,Small hydro,10,-32
+6430,Small hydro,Small hydro,11,-58
+6430,Small hydro,Small hydro,12,6794
+6431,Gorge,Skagit,1,65651
+6431,Gorge,Skagit,2,31459
+6431,Gorge,Skagit,3,63120
+6431,Gorge,Skagit,4,63152
+6431,Gorge,Skagit,5,55350
+6431,Gorge,Skagit,6,53478
+6431,Gorge,Skagit,7,52816
+6431,Gorge,Skagit,8,53525
+6431,Gorge,Skagit,9,60989
+6431,Gorge,Skagit,10,63916
+6431,Gorge,Skagit,11,60951
+6431,Gorge,Skagit,12,64551
+6432,Diablo,Skagit,1,52367
+6432,Diablo,Skagit,2,36868
+6432,Diablo,Skagit,3,47635
+6432,Diablo,Skagit,4,49060
+6432,Diablo,Skagit,5,38234
+6432,Diablo,Skagit,6,34059
+6432,Diablo,Skagit,7,38152
+6432,Diablo,Skagit,8,39853
+6432,Diablo,Skagit,9,12006
+6432,Diablo,Skagit,10,-118
+6432,Diablo,Skagit,11,-194
+6432,Diablo,Skagit,12,13474
+6433,Boundary,Boundary,1,220146
+6433,Boundary,Boundary,2,242583
+6433,Boundary,Boundary,3,286878
+6433,Boundary,Boundary,4,249073
+6433,Boundary,Boundary,5,401290
+6433,Boundary,Boundary,6,434249
+6433,Boundary,Boundary,7,261164
+6433,Boundary,Boundary,8,135421
+6433,Boundary,Boundary,9,138906
+6433,Boundary,Boundary,10,269165
+6433,Boundary,Boundary,11,199563
+6433,Boundary,Boundary,12,181845
