@@ -1,0 +1,39 @@
+parameter,symbol,value,unit,status,source,note
+CCA emission factor unspecified power,e_u,0.428,tCO2e/MWh,final,WAC 173-441-124,
+No-cost allowances vintage 2024,N,395506,allowances,final,Ecology no-cost allocation to electric utilities (see scl_cca_no_cost_allocation_2023_2030.csv),vintage 2024; full 2023-2030 schedule in the allocation file
+Auction 1 settlement price (Mar 2024),A_1,25.76,$/allowance,final,Ecology auction summary report,
+Auction 2 settlement price (Jun 2024),A_2,29.92,$/allowance,final,https://apps.ecology.wa.gov/publications/documents/2414027.pdf,
+Auction 3 settlement price (Sep 2024),A_3,29.88,$/allowance,final,Ecology auction summary report,
+Auction 4 settlement price (Dec 2024),A_4,40.26,$/allowance,final,Ecology auction summary report,
+Auction 1 current allowances offered,Abar_1,,allowances,TO FILL,Ecology auction summary report (Mar 2024),auction purchase limit = 10% of this
+Auction 2 current allowances offered,Abar_2,7802337,allowances,final,https://apps.ecology.wa.gov/publications/documents/2414027.pdf,auction purchase limit = 10% of this
+Auction 3 current allowances offered,Abar_3,,allowances,TO FILL,Ecology auction summary report (Sep 2024),auction purchase limit = 10% of this
+Auction 4 current allowances offered,Abar_4,,allowances,TO FILL,Ecology auction summary report (Dec 2024),auction purchase limit = 10% of this
+Auction purchase limit share,abar_share,0.10,fraction,final,WAC 173-446-330,
+Secondary-market allowance price,A_s,31.46,$/allowance,assumption,average of 2024 auction prices,sensitivity
+Offset price,A_o,26.74,$/offset,assumption,15% below A_s,sensitivity 10-20%
+Offset limit share (2023-26),alpha,0.05,fraction,final,WAC 173-446-600,tribal offsets not used
+Shortfall penalty multiple,kappa,4,allowances per missing allowance,final,RCW 70A.65.200,
+Required consignment,K_req,0,allowances,final,starts with vintage 2027,
+EIA renewable target share,theta,0.15,fraction,final,RCW 19.285.040,
+SCL load 2022,D_2022,,MWh,TO FILL,Commerce EIA compliance report,
+SCL load 2023,D_2023,9198138,MWh,final,Commerce EIA compliance report,
+EIA REC price (time series),H_t,see file,$/REC,engineered,processed/scl_2024_hourly_rec_price.csv (step6_rec_prices.py),monthly; constant within month; scenarios low/base/high = $6.50/$8.75/$12.00 at Jun 2024 (Karbone Market Update 26 Jun 2024)
+EIA penalty (2007 dollars),H_penalty,50,$/MWh shortfall,final,https://lawfilesext.leg.wa.gov/law/RCWPDF/RCW%20%2019%20%20TITLE/RCW%20%2019%20.285%20%20CHAPTER/RCW%20%2019%20.285%20.060.pdf,adjusted yearly by GDP deflator since 2007; upper bound on REC value
+BPA Block delivery,B,487,MW flat,final,4278100 MWh (SCL 2026 IRP) / 8784 h,
+Columbia Ridge landfill gas,W_lfg,7.9,MW flat,assumption,check against EIA-923,
+Reserve share of load,rho_L,0.03,fraction,assumption,Western Power Pool Reserve Sharing Group,
+Reserve share of generation,rho_G,0.03,fraction,assumption,Western Power Pool Reserve Sharing Group,
+Skagit minimum flow,Q_min_skagit,2100,cfs,assumption,1991 Skagit Fisheries Settlement (secondary source),actual license flows vary by season
+Skagit down-ramp limit,ramp_dn_skagit,3000,cfs/h,assumption,1991 Skagit Fisheries Settlement (secondary source),
+Ross full pool,L_max_ross,1602.5,ft,final,USGS 12175000 capacity table datum,
+Ross minimum pool,L_min_ross,1475,ft,final,USGS 12175000 capacity table,
+Ross flood-control space by Nov 15,FC_nov15,60000,acre-ft,final,FERC license P-553,
+Ross flood-control space Dec 1-Mar 15,FC_winter,120000,acre-ft,final,FERC license P-553,
+Boundary operating range,L_boundary,1954-1994,ft,final,FERC license P-2144,modeled as daily energy balance (no storage curve)
+Boundary summer minimum level,L_min_boundary_summer,1982,ft,final,FERC license P-2144,Memorial Day to Labor Day
+REC-eligible hydro share,v,,fraction,TO FILL,SCL EIA compliance report (Commerce),incremental hydro MWh / total SCL hydro MWh; existing hydro is otherwise ineligible
+Ross nameplate,Pnp_ross,450,MW,final,SCL Fingertip Facts,Skagit plant
+Diablo nameplate,Pnp_diablo,182,MW,final,SCL Fingertip Facts,Skagit plant
+Gorge nameplate,Pnp_gorge,207,MW,final,SCL Fingertip Facts,Skagit plant
+Boundary nameplate,Pnp_boundary,1159,MW,final,SCL Fingertip Facts,
